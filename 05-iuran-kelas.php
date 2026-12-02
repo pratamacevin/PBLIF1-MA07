@@ -10,12 +10,12 @@
   <div class="topbar"><span><b>05 / 07 — Iuran Kelas</b></span><span>WIREFRAME DESKTOP • Pencatatan iuran per siswa</span></div>
   <header class="appbar"><h1>Aplikasi Pengelolaan Iuran Kas Kelas</h1><span class="meta">Kelas TI-1A | Bendahara</span></header>
   <nav class="nav">
-    <a href="03-dashboard.html">Dashboard</a>
-    <a href="04-kategori.html">Kategori</a>
-    <a class="active" href="05-iuran-kelas.html">Iuran Kelas</a>
-    <a href="06-transaksi.html">Transaksi</a>
-    <a href="07-laporan.html">Laporan</a>
-    <a href="02-login.html">Keluar</a>
+    <a href="03-dashboard.php">Dashboard</a>
+    <a href="04-kategori.php">Kategori</a>
+    <a class="active" href="05-iuran-kelas.php">Iuran Kelas</a>
+    <a href="06-transaksi.php">Transaksi</a>
+    <a href="07-laporan.php">Laporan</a>
+    <a href="02-login.php">Keluar</a>
   </nav>
 
   <main>

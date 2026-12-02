@@ -19,15 +19,15 @@
         <div class="note">Gunakan akun yang sudah terdaftar. Belum memiliki akun pengelola? Pilih Registrasi pada formulir Login.</div>
       </div>
 
-      <form class="card" onsubmit="return false">
+      <form class="card">
         <h3>Login</h3>
         <p class="sub">Masukkan data akun pengelola / bendahara.</p>
         <label for="user">Username</label>
         <input id="user" type="text" placeholder="Masukkan username">
         <label for="pw">Password</label>
         <input id="pw" type="password" placeholder="Masukkan password">
-        <a class="btn block" href="03-dashboard.html">Masuk</a>
-        <p class="switch">Belum punya akun? <a href="01-registrasi.html">Registrasi</a></p>
+        <a class="btn block" href="03-dashboard.php">Masuk</a>
+        <p class="switch">Belum punya akun? <a href="01-registrasi.php">Registrasi</a></p>
       </form>
     </div>
   </main>

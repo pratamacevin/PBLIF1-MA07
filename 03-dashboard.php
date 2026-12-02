@@ -10,12 +10,12 @@
   <div class="topbar"><span><b>03 / 07 — Dashboard</b></span><span>WIREFRAME DESKTOP • FR-11 · Ringkasan kas</span></div>
   <header class="appbar"><h1>Aplikasi Pengelolaan Iuran Kas Kelas</h1><span class="meta">Kelas TI-1A | Bendahara</span></header>
   <nav class="nav">
-    <a class="active" href="03-dashboard.html">Dashboard</a>
-    <a href="04-kategori.html">Kategori</a>
-    <a href="05-iuran-kelas.html">Iuran Kelas</a>
-    <a href="06-transaksi.html">Transaksi</a>
-    <a href="07-laporan.html">Laporan</a>
-    <a href="02-login.html">Keluar</a>
+    <a class="active" href="03-dashboard.php">Dashboard</a>
+    <a href="04-kategori.php">Kategori</a>
+    <a href="05-iuran-kelas.php">Iuran Kelas</a>
+    <a href="06-transaksi.php">Transaksi</a>
+    <a href="07-laporan.php">Laporan</a>
+    <a href="02-login.php">Keluar</a>
   </nav>
 
   <main>
@@ -46,7 +46,7 @@
         <div class="progress"><span class="tag ok">24 lunas</span><span class="tag warn">6 belum bayar</span></div>
         <div class="line-sum"><span>Terkumpul</span><b>Rp480.000</b></div>
         <div class="line-sum"><span>Tunggakan</span><b>Rp120.000</b></div>
-        <p class="mt"><a href="05-iuran-kelas.html" style="text-decoration:underline">Lihat status siswa di Iuran Kelas</a></p>
+        <p class="mt"><a href="05-iuran-kelas.php" style="text-decoration:underline">Lihat status siswa di Iuran Kelas</a></p>
       </section>
     </div>
 
@@ -64,7 +64,7 @@
           <tr><td>10 Okt 2026</td><td>Pengeluaran</td><td>Kebersihan</td><td>Rp50.000</td><td>Pembelian perlengkapan kebersihan</td></tr>
         </tbody>
       </table>
-      <div class="tablefoot"><span>25 pemasukan • 2 pengeluaran</span><a href="06-transaksi.html" style="text-decoration:underline">Lihat Semua Transaksi</a></div>
+      <div class="tablefoot"><span>25 pemasukan • 2 pengeluaran</span><a href="06-transaksi.php" style="text-decoration:underline">Lihat Semua Transaksi</a></div>
     </section>
 
     <div class="hint">Saldo kas Rp450.000 adalah dana yang sudah diterima dikurangi pengeluaran. Tunggakan iuran Rp120.000 belum diterima dan tidak termasuk pemasukan.</div>

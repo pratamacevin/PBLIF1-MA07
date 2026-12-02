@@ -19,7 +19,7 @@
         <div class="note">Akun ini digunakan untuk mengelola kas kelas, bukan akun siswa. Setelah mendaftar, gunakan username dan password untuk Login.</div>
       </div>
 
-      <form class="card" onsubmit="return false">
+      <form action="02-login.php" method="post" class="card">
         <h3>Registrasi</h3>
         <p class="sub">Lengkapi data untuk membuat akun pengelola.</p>
         <label for="nama">Nama Lengkap</label>
@@ -30,8 +30,8 @@
         <input id="pw" type="password" placeholder="Masukkan password">
         <label for="pw2">Konfirmasi Password</label>
         <input id="pw2" type="password" placeholder="Ulangi password">
-        <button class="btn block" type="submit">Daftar</button>
-        <p class="switch">Sudah punya akun? <a href="02-login.html">Login</a></p>
+        <button type="submit" class="btn block" >Daftar</button>
+        <p class="switch">Sudah punya akun? <a href="02-login.php">Login</a></p>
       </form>
     </div>
   </main>
